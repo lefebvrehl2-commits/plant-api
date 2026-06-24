@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestion des Plantes</title>
+    <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+
+    <h1>🌿 Gestion des Plantes</h1>
+
+    <!-- Formulaire -->
+    <section class="form-section">
+        <h2 id="form-title">Ajouter une plante</h2>
+
+        <form id="plant-form">
+            <label>Nom :</label>
+            <input type="text" id="name" required>
+
+            <label>Espèce :</label>
+            <input type="text" id="species" required>
+
+            <label>Lumière :</label>
+            <input type="text" id="sunlight" required>
+
+            <label>Arrosage :</label>
+            <input type="text" id="watering" required>
+
+            <label>Animal-friendly :</label>
+            <select id="pet_friendly">
+                <option value="1">Oui</option>
+                <option value="0">Non</option>
+            </select>
+
+            <label>Taille (cm) :</label>
+            <input type="number" id="height_cm" required>
+
+            <label>Catégorie :</label>
+            <select id="category_id"></select>
+
+            <button type="submit" id="submit-btn">Ajouter</button>
+        </form>
+    </section>
+
+    <!-- Tableau -->
+    <section>
+    <h2>Liste des plantes</h2>
+
+    <input type="text" id="search" placeholder="🔍 Rechercher une plante..." />
+
+    <table id="plants-table">
+<thead>
+    <tr>
+          <th data-sort="id">ID</th>
+          <th data-sort="name">Nom</th>
+          <th data-sort="species">Espèce</th>
+          <th data-sort="sunlight">Lumière</th>
+          <th data-sort="watering">Arrosage</th>
+          <th data-sort="pet_friendly">Animal-friendly</th>
+          <th data-sort="height_cm">Taille</th>
+          <th data-sort="category_label">Catégorie</th>
+          <th>Actions</th>
+    </tr>
+</thead>
+
+        <tbody></tbody>
+    </table>
+
+    <div id="pagination">
+        <button id="prev-page">⬅️ Précédent</button>
+        <span id="page-info"></span>
+        <button id="next-page">Suivant ➡️</button>
+    </div>
+</section>
+
+    <script src="script.js?v=3"></script>
+</body>
+</html>

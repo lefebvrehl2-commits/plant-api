@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: #f6fff8;
+}
+
+h1, h2 {
+    color: #2d6a4f;
+}
+
+/* Formulaire */
+.form-section {
+    background: #d8f3dc;
+    padding: 15px;
+    border-radius: 8px;
+    max-width: 450px;
+    margin-bottom: 25px;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 10px;
+}
+
+button {
+    padding: 6px 12px;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+}
+
+/* Tableau */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: white;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+
+th {
+    background: #b7e4c7;
+}
+
+/* Boutons actions */
+button.edit-btn {
+    background: #ffdd57;
+}
+
+button.delete-btn {
+    background: #ff6b6b;
+    color: white;
+}
+
+/* Pagination */
+#pagination {
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#pagination button {
+    background: #40916c;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 5px;
+}
+
+#page-info {
+    font-weight: bold;
+}
+#search {
+    width: 300px;
+    padding: 10px;
+    margin: 15px 0;
+    border: 2px solid #40916c;
+    border-radius: 6px;
+    font-size: 16px;
+    display: block;
+    background: #ffffff;
+    color: #000000;
+}
+
